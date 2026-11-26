@@ -10,6 +10,7 @@ class Pair{
         c = col;
     }
 }
+
 public class NumberOfIslands {
    
     public void bfs(char[][] grid, int r, int c, boolean[][] vis){
