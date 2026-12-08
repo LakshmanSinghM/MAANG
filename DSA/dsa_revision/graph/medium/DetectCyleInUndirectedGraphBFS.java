@@ -1,8 +1,11 @@
+package dsa_revision.graph.medium;
 import java.util.LinkedList;
 import java.util.Queue;
 
 class Pair {
+
   int parent, node;
+
   Pair(int n, int p) {
     this.node = n;
     this.parent = p;
@@ -11,9 +14,12 @@ class Pair {
 
 public class DetectCyleInUndirectedGraph {
 
-  boolean dfs(ArrayList<ArrayList<Integer>> adj, int i, boolean vis[],
-              Queue<Pair> q) {
-
+  boolean dfs(
+    ArrayList<ArrayList<Integer>> adj,
+    int i,
+    boolean vis[],
+    Queue<Pair> q
+  ) {
     q.offer(new Pair(i, -1));
     vis[i] = true;
 
@@ -32,12 +38,11 @@ public class DetectCyleInUndirectedGraph {
   }
 
   public boolean isCycle(ArrayList<ArrayList<Integer>> adj) {
-
     Queue<Pair> q = new LinkedList<>();
     boolean vis[] = new boolean[adj.size()];
 
     for (int i = 0; i < adj.size(); i++) {
-        //!vis[i] dont miss this ever
+      //!vis[i] dont miss this ever
       if (!vis[i] && dfs(adj, i, vis, q) == true) {
         return true;
       }
