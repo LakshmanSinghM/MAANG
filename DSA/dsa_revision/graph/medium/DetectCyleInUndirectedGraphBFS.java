@@ -14,7 +14,7 @@ class Pair {
 
 public class DetectCyleInUndirectedGraph {
 
-  boolean dfs(
+  boolean bfs(
     ArrayList<ArrayList<Integer>> adj,
     int i,
     boolean vis[],
