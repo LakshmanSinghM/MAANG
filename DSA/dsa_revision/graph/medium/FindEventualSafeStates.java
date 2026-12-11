@@ -2,5 +2,7 @@ package dsa_revision.graph.medium;
 
 public class FindEventualSafeStates {
 
-  public static void main(String[] args) {}
+  public static void main(String[] args) {
+    // posting for the home and travelling 
+  }
 }
