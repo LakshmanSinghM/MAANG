@@ -5,14 +5,10 @@ import java.util.List;
 import java.util.Queue;
 import java.util.Stack;
 
-public class TopoSortAlgo {
+public class TopoSortAlgoUsingDFS {
 
-  static void dfs(
-    List<List<Integer>> adj,
-    boolean vis[],
-    int node,
-    Stack<Integer> stack
-  ) {
+  static void dfs(List<List<Integer>> adj, boolean vis[], int node, Stack<Integer> stack ) {
+   
     vis[node] = true;
 
     for (int n : adj.get(node)) {
@@ -24,6 +20,7 @@ public class TopoSortAlgo {
   }
 
   public static void main(String[] args) {
+    
     List<List<Integer>> adj = new ArrayList<>();
     boolean vis[] = new boolean[adj.size()];
     Stack<Integer> stack = new Stack<>();
