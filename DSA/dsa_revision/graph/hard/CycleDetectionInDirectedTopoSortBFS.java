@@ -7,7 +7,8 @@ import java.util.Queue;
 public class CycleDetectionInDirectedTopoSortBFS {
 
   // topo dfs and bfs are in the progress kahn's and topo
-
+ 
+  // we are deciding the cycle here using the topo sort bfs
   static boolean bfsTopoSortCycleDetection(List<List<Integer>> adj,int indegree[], int n ){
 
     for(int i=0; i<n; i++){
@@ -33,7 +34,9 @@ public class CycleDetectionInDirectedTopoSortBFS {
         }
     }
     // for doing the check of the size we can have a counter nothing else instread of the topo list
-    return topo.size()==n;
+    if(topo.size()==n) return false; // here we need to think why this condition in DAG ( These all nodes can be processed only when there is not cycle in the graph or DAG)
+   
+    return true;
   }
 
   public static void main(String[] args) {
