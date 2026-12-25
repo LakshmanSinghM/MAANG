@@ -46,6 +46,6 @@ public class FindEventualSafeStates {
 
   public static void main(String[] args) {
     // in prgress
-    // in progress stuff due to santa 
+    // in progress stuff due to santa
   }
 }
