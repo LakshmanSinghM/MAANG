@@ -4,6 +4,8 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.Queue;
 
+// https://leetcode.com/problems/all-paths-from-source-to-target/
+
 public class AllPathsFromSourceToDestination { 
 
     void dfs(int node, int des, int[][] graph, List<Integer> list, List<List<Integer>> lists, boolean vis[]) {
@@ -17,6 +19,7 @@ public class AllPathsFromSourceToDestination {
 
         for (int n : graph[node]) {
             dfs(n, des, graph, list, lists, vis);
+            // jitne deep gye utne upar aao
             // keep removing until we reach to last node/prev node to explore more paths
             list.removeLast();
         }
